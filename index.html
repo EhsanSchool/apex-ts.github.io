@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070505"><title>VANTA R — Configuration Studio</title>
+<link rel="preconnect" href="https://images.higgs.ai"><link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><div id="app"><div class="loading" id="loading">VANTA R</div>
+<section id="dark" class="scene">
+<header class="header dark-header"><div class="brand">VANTA R</div><nav class="tabs" id="darkTabs"><span class="pill"></span><button class="tab" data-step="0" disabled>Power</button><button class="tab" data-step="0" disabled>Aero</button><button class="tab active" data-step="0">Colours</button><button class="tab" data-step="1">Wheels</button><button class="tab" data-step="2">Interior</button><button class="tab" data-step="3">Finish</button></nav><div class="price">$ 189,000</div><button class="next" id="next">Next step <span>→</span></button></header>
+<canvas id="car3d" aria-label="Interactive 3D VANTA R car model"></canvas><div id="world"><div id="layers"></div><div id="rimbox"><div class="carbox" id="wheelCarBox"><div class="wheel-slot" id="rearSlot"><div class="dip"></div></div><div class="wheel-slot" id="frontSlot"><div class="dip"></div></div></div></div></div>
+<div id="ticker"><div class="track" id="track"></div></div><div id="arrow">→</div>
+<div id="wheelCards"></div>
+<div id="interior"><div id="frame"></div></div><div id="matCards"></div>
+</section>
+<section id="light"><header class="header light-header"><div class="brand">VANTA R</div><nav class="tabs" id="lightTabs"><span class="pill"></span><button class="tab" data-step="0" disabled>Power</button><button class="tab" data-step="0" disabled>Aero</button><button class="tab" data-step="0">Colours</button><button class="tab" data-step="1">Wheels</button><button class="tab" data-step="2">Interior</button><button class="tab active" data-step="3">Finish</button></nav><div class="price">$ 189,000</div><button class="next" id="checkout">Checkout <span>→</span></button></header><div id="topbox"></div><div id="specs"></div></section>
+</div>
+<script src="script.js" defer></script><script type="module" src="car3d.js"></script></body></html>
