@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Discover Iran — explore the provinces, culture, history and landscapes of Iran.">
+  <title>DISCOVER IRAN | کشف ایران</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Discover Iran home"><span class="brand-mark">D</span><span>DISCOVER <b>IRAN</b></span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#destinations" data-i18n="navDestinations">مقصدها</a>
+      <a href="#provinces" data-i18n="navProvinces">استان‌ها</a>
+      <a href="#culture" data-i18n="navCulture">فرهنگ</a>
+    </nav>
+    <div class="top-actions">
+      <span class="country-stat"><b>۱٬۶۴۸٬۱۹۵</b><small data-i18n="areaUnit">کیلومتر مربع</small></span>
+      <button class="language-switch" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-meta"><span data-i18n="heroEyebrow">سرزمین تاریخ، طبیعت و فرهنگ</span><span>IRAN · ۳۱ PROVINCES</span></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroLabel">سفر از اینجا آغاز می‌شود</p>
+        <h1>DISCOVER<br><em>IRAN</em></h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">از کوهستان‌های سربلند تا سواحل آفتابی؛ ایران را عمیق‌تر کشف کنید.</p>
+        <form class="search-box" id="searchForm" role="search">
+          <span class="search-icon">⌕</span>
+          <input id="siteSearch" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="نام شهر، استان یا جاذبه را جست‌وجو کنید...">
+          <button type="submit" data-i18n="searchButton">جست‌وجو</button>
+        </form>
+        <div class="search-hint" id="searchHint" aria-live="polite"></div>
+      </div>
+      <div class="hero-bottom"><span data-i18n="heroBottom">یک سرزمین؛ هزاران روایت</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="quick-facts section-wrap">
+      <div class="fact"><span class="fact-number">۳۱</span><span data-i18n="factProvinces">استان</span></div>
+      <div class="fact"><span class="fact-number">۲٬۵۰۰+</span><span data-i18n="factHistory">سال تاریخ ثبت‌شده</span></div>
+      <div class="fact"><span class="fact-number">۴</span><span data-i18n="factSeasons">فصل و اقلیم گوناگون</span></div>
+      <p data-i18n="factText">ایران را از نگاه جغرافیا، میراث تاریخی و زندگی محلی بشناسید.</p>
+    </section>
+
+    <section class="section-wrap destinations" id="destinations">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="curatedEyebrow">انتخاب سردبیر</p><h2 data-i18n="destinationsTitle">روایت‌هایی از ایران</h2></div><a href="#provinces" class="text-link" data-i18n="allProvinces">همه استان‌ها ↗</a></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large" data-province="فارس">
+          <img src="https://images.unsplash.com/photo-1590050752117-23a9d7fc6c3b?auto=format&fit=crop&w=1400&q=85" alt="Persepolis ancient ruins">
+          <div class="feature-overlay"><span>FARS · 01</span><h3>فارس؛ شکوه تمدن</h3><p data-i18n="featureFars">از تخت جمشید تا باغ‌های تاریخی شیراز</p></div>
+        </article>
+        <article class="feature-card" data-province="گیلان">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=85" alt="Lush green forest">
+          <div class="feature-overlay"><span>GILAN · 02</span><h3>گیلان؛ سبزِ بی‌پایان</h3><p data-i18n="featureGilan">جنگل، باران و طعم‌های محلی</p></div>
+        </article>
+        <article class="feature-card" data-province="هرمزگان">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Turquoise sea and coastline">
+          <div class="feature-overlay"><span>HORMOZGAN · 03</span><h3>هرمزگان؛ رنگ‌های جنوب</h3><p data-i18n="featureHormozgan">جزیره‌ها، ساحل و فرهنگ دریایی</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap province-section" id="provinces">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="atlasEyebrow">اطلس ایران</p><h2 data-i18n="provincesTitle">۳۱ استان، بی‌شمار تجربه</h2><p class="section-intro" data-i18n="provincesIntro">استان موردنظر را انتخاب کنید و با جاذبه‌ها، تاریخ و خوراک محلی آن آشنا شوید.</p></div><div class="province-count">01 — 31</div></div>
+      <div class="province-toolbar"><label class="province-search"><span>⌕</span><input id="provinceSearch" type="search" data-i18n-placeholder="provinceSearchPlaceholder" placeholder="جست‌وجوی استان یا شهر..."></label><span id="resultCount" class="result-count"></span></div>
+      <div class="province-grid" id="provinceGrid"></div>
+    </section>
+
+    <section class="culture-band" id="culture">
+      <div class="culture-image"></div><div class="culture-copy"><p class="eyebrow" data-i18n="cultureEyebrow">فراتر از مقصد</p><h2 data-i18n="cultureTitle">ایران را زندگی کنید.</h2><p data-i18n="cultureText">فرهنگ ایران در معماری، موسیقی، صنایع‌دستی، آیین‌ها و سفره‌های رنگارنگ آن جریان دارد. هر منطقه، زبان و روایت ویژه‌ی خود را به این سرزمین افزوده است.</p><div class="culture-tags"><span data-i18n="tagHeritage">میراث فرهنگی</span><span data-i18n="tagCuisine">خوراک محلی</span><span data-i18n="tagNature">طبیعت</span></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">D</span><span>DISCOVER <b>IRAN</b></span></a><p data-i18n="footerText">برای شناختن سرزمینی با روایت‌های بی‌پایان.</p><div class="footer-bottom"><span>© 2026 DISCOVER IRAN</span><span id="designerCredit">Designed by Mohammad Kashtiaray</span><span data-i18n="weatherCredit">آب‌وهوا: Open-Meteo</span></div></footer>
+
+  <dialog class="province-dialog" id="provinceDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
